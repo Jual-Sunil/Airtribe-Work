@@ -1,0 +1,20 @@
+[
+  {
+    "id": 1,
+    "title": "Login button not working",
+    "description": "Users cannot log in on mobile",
+    "status": "open",
+    "priority": "critical",
+    "reporter_id": 1,
+    "created_at": "2026-06-18 11:23:11.896168"
+  },
+  {
+    "id": 2,
+    "title": "Update sidebar colour",
+    "description": "Change sidebar background from grey to white",
+    "status": "open",
+    "priority": "low",
+    "reporter_id": 1,
+    "created_at": "2026-06-18 11:25:50.435201"
+  }
+]
