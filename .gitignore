@@ -1,0 +1,17 @@
+# Python bytecode
+__pycache__/
+*.py[cod]
+
+# VS Code
+.vscode/
+
+# Virtual environment (if one gets created later inside the project)
+venv/
+env/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Django secret key / environment variables
+.env
